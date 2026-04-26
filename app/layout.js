@@ -10,7 +10,7 @@ const cairo = Cairo({
 
 export const metadata = {
   title: "DevStep | منصة تعليمية متكاملة",
-  description: "منصة تعليمية متكاملة في قلب فيصل",
+  description: "منصة تعليمية بناء المستقبل الرقمي.. كوداً وتعلِيماً.",
 };
 
 export default function RootLayout({ children }) {
